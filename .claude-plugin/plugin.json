@@ -1,0 +1,11 @@
+{
+  "name": "blender-autopilot",
+  "displayName": "Blender Autopilot",
+  "version": "0.1.0",
+  "description": "Claude runs Blender VFX and CG projects from footage or idea to finished film: automatic camera tracking, true-to-scale placement in real footage, hard-surface modelling by script, light and haze matching, compositing, collision and ground checks, resumable 4K renders with frame verification, and transparent film titles. Works through Blender MCP or headless.",
+  "author": { "name": "nnlgsakib", "url": "https://github.com/nnlgsakib" },
+  "homepage": "https://github.com/nnlgsakib/blender-autopilot",
+  "repository": "https://github.com/nnlgsakib/blender-autopilot",
+  "license": "MIT",
+  "keywords": ["blender", "vfx", "cg", "camera-tracking", "matchmove", "compositing", "eevee", "modelling", "drone", "render", "title", "film"]
+}

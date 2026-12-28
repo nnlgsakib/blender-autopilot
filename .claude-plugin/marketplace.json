@@ -1,0 +1,14 @@
+{
+  "name": "blender-autopilot",
+  "description": "Blender Autopilot: VFX and CG projects in Blender, from footage to finished film.",
+  "owner": { "name": "nnlgsakib", "url": "https://github.com/nnlgsakib" },
+  "plugins": [
+    {
+      "name": "blender-autopilot",
+      "source": "./",
+      "description": "Claude tracks footage, builds and places 3D assets, matches light and haze, checks its own work with numbers, renders in 4K and makes titles, all in Blender 5.",
+      "category": "creative",
+      "tags": ["blender", "vfx", "camera-tracking", "compositing", "3d"]
+    }
+  ]
+}
